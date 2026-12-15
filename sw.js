@@ -1,4 +1,4 @@
-const cacheName='melodygo-drums-v2';
+const cacheName='melodygo-drums-v3';
 const files=['./','./index.html','./ui.css','./app.js','./icon-192.png','./icon-512.png','./manifest.webmanifest'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(cacheName).then(c=>c.addAll(files)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('melodygo-drums-')&&k!==cacheName).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f3f7fd">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; style-src 'self' 'unsafe-inline'">
+<title>小蓝琴 · 随身鼓组</title>
+<link rel="icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="ui.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><img src="icon-192.png" width="42" height="42" alt=""><div><b>小蓝琴</b><small>MELODY GO</small></div><button id="install" hidden>安装</button><span id="badge">未连接</span></header>
+<main>
+<section class="link">
+<h1>随身鼓组</h1>
+<p>右旋钮 <b>20 档</b>　左旋钮 <b>C4</b></p>
+<button id="connect"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 6l13 11-6 5V2l6 5L5 18"/></svg><span>连接小蓝琴</span></button>
+<div id="msg" role="status">打开蓝牙，拔掉琴的 USB 线，关闭电脑版鼓组。</div>
+</section>
+<section id="panel">
+<div class="monitor"><div><small>最近敲击</small><strong id="last">等待演奏</strong></div><div class="meter" aria-hidden="true"></div><div><small>力度</small><strong id="velocity">–</strong></div></div>
+<div id="board"></div>
+<div class="legend"><span>踩镲</span><span>军鼓</span><span>底鼓</span><button id="test" disabled>▶ 试打四下</button></div>
+</section>
+<div class="caption"><b>双手练习</b><span id="count">0 次敲击</span></div>
+<p class="tips">下排 3、6 打军鼓，4、5 打底鼓。上排 1、6 闭镲，下排 1、高 1 开镲。连上后也可以点屏幕试音。</p>
+<details><summary>使用与连接帮助</summary>
+<p id="help">用安卓 Chrome 打开，在蓝牙列表中选 SPRINGVOICE_BLE。连接后请保持页面在前台，避免锁屏。浏览器菜单可将本页添加到主屏幕。</p>
+<p>声音从小蓝琴发出，按住右旋钮旋转可调音量。找不到琴时，请关闭电脑端鼓组和其他已连琴的应用，确认琴开机后重试。</p>
+<p>琴内 6 档保持原样。断开连接后手机停止改键。</p>
+</details>
+<footer id="foot">蓝牙 MIDI　·　26 键</footer>
+</main></body></html>
